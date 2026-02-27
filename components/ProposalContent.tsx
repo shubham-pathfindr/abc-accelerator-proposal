@@ -1,6 +1,4 @@
-import React from 'react';
-
-export const ProposalContent: React.FC = () => {
+export const ProposalContent = () => {
   return (
     <div className="space-y-40">
       {/* Hero Section */}

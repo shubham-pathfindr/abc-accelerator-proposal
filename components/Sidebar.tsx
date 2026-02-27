@@ -1,5 +1,4 @@
-
-import React from 'react';
+"use client";
 
 interface SidebarProps {
   activeSection: string;
@@ -28,21 +27,20 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeSection, isOpen, onClose
 
   return (
     <>
-      {/* Overlay */}
       {isOpen && (
-        <div 
-          className="fixed inset-0 bg-black/60 z-40 lg:hidden backdrop-blur-sm" 
+        <div
+          className="fixed inset-0 bg-black/60 z-40 lg:hidden backdrop-blur-sm"
           onClick={onClose}
         />
       )}
-      
+
       <aside className={sidebarClasses}>
         <div className="p-8">
           <div className="mb-10">
             <h1 className="text-2xl font-black text-white tracking-tighter italic font-serif">PATHFINDR</h1>
             <p className="text-[10px] uppercase tracking-widest text-brand-teal font-bold font-sans">AI Accelerator</p>
           </div>
-          
+
           <nav className="space-y-1">
             {navItems.map((item) => (
               <a
@@ -51,8 +49,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeSection, isOpen, onClose
                 onClick={onClose}
                 className={`
                   block px-4 py-2.5 text-sm font-medium rounded-lg transition-all font-sans
-                  ${activeSection === item.id 
-                    ? 'bg-brand-teal text-white shadow-lg shadow-brand-teal/20' 
+                  ${activeSection === item.id
+                    ? 'bg-brand-teal text-white shadow-lg shadow-brand-teal/20'
                     : 'text-brand-cloud/60 hover:bg-white/5 hover:text-white'}
                 `}
               >
@@ -61,7 +59,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeSection, isOpen, onClose
             ))}
           </nav>
         </div>
-        
+
         <div className="absolute bottom-0 left-0 right-0 p-8">
           <div className="p-4 bg-white/5 rounded-xl border border-white/10 backdrop-blur-sm">
             <p className="text-[10px] uppercase font-bold text-brand-teal/60 mb-1 font-sans">Prepared for</p>

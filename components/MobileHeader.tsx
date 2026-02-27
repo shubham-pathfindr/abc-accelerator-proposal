@@ -1,5 +1,4 @@
-
-import React from 'react';
+"use client";
 
 interface MobileHeaderProps {
   onToggle: () => void;
@@ -9,7 +8,7 @@ export const MobileHeader: React.FC<MobileHeaderProps> = ({ onToggle }) => {
   return (
     <header className="sticky top-0 z-30 lg:hidden bg-brand-midnight/80 backdrop-blur-md border-b border-white/5 px-6 py-4 flex justify-between items-center">
       <div className="font-serif font-black text-xl tracking-tighter italic text-white">PATHFINDR</div>
-      <button 
+      <button
         onClick={onToggle}
         className="p-2 bg-white/5 rounded-lg text-brand-cloud/80 hover:bg-white/10 transition-colors"
       >

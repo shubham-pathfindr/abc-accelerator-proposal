@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-midnight: #0B1B2B;
+  --color-brand-teal: #00A680;
+  --color-brand-coral: #FF814F;
+  --color-brand-violet: #595CD4;
+  --color-brand-magenta: #FF89FC;
+  --color-brand-cloud: #F5F5F5;
+  --color-brand-slate: #2A4057;
+  --color-brand-azure: #3894E3;
+
+  --font-serif: "DM Serif Display", serif;
+  --font-sans: "Roboto", sans-serif;
+
+  --animate-wander-slow: wander-1 25s ease-in-out infinite;
+  --animate-wander-medium: wander-2 30s ease-in-out infinite;
+}
+
+@keyframes wander-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.2; }
+  25% { transform: translate(10%, 10%) scale(1.1); opacity: 0.3; }
+  50% { transform: translate(-5%, 20%) scale(0.9); opacity: 0.2; }
+  75% { transform: translate(-15%, -5%) scale(1.05); opacity: 0.3; }
+}
+
+@keyframes wander-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.1; }
+  33% { transform: translate(-15%, 15%) scale(1.2); opacity: 0.2; }
+  66% { transform: translate(10%, -10%) scale(0.9); opacity: 0.15; }
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  scroll-behavior: smooth;
+}
