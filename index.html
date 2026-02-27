@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathfindr | ABC AI Accelerator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                midnight: '#0B1B2B',
+                teal: '#00A680',
+                coral: '#FF814F',
+                violet: '#595CD4',
+                magenta: '#FF89FC',
+                cloud: '#F5F5F5',
+                slate: '#2A4057',
+                azure: '#3894E3',
+              }
+            },
+            fontFamily: {
+              serif: ['"DM Serif Display"', 'serif'],
+              sans: ['Roboto', 'sans-serif'],
+            },
+            animation: {
+              'wander-slow': 'wander-1 25s ease-in-out infinite',
+              'wander-medium': 'wander-2 30s ease-in-out infinite',
+            },
+            keyframes: {
+              'wander-1': {
+                '0%, 100%': { transform: 'translate(0, 0) scale(1)', opacity: '0.2' },
+                '25%': { transform: 'translate(10%, 10%) scale(1.1)', opacity: '0.3' },
+                '50%': { transform: 'translate(-5%, 20%) scale(0.9)', opacity: '0.2' },
+                '75%': { transform: 'translate(-15%, -5%) scale(1.05)', opacity: '0.3' },
+              },
+              'wander-2': {
+                '0%, 100%': { transform: 'translate(0, 0) scale(1)', opacity: '0.1' },
+                '33%': { transform: 'translate(-15%, 15%) scale(1.2)', opacity: '0.2' },
+                '66%': { transform: 'translate(10%, -10%) scale(0.9)', opacity: '0.15' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-brand-midnight text-brand-cloud overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
